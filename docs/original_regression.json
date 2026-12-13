@@ -1,0 +1,50 @@
+[
+  {
+    "file": "results/phase2_monthly_yoy.csv",
+    "byte_identical": true,
+    "original_sha256": "b925803960c1dd9eeea5ffea9124ab45f58b872a09a4212fb288d72f8669c94e",
+    "regenerated_sha256": "b925803960c1dd9eeea5ffea9124ab45f58b872a09a4212fb288d72f8669c94e"
+  },
+  {
+    "file": "results/phase2_did.csv",
+    "byte_identical": true,
+    "original_sha256": "ad5e690bac49851945f694c80d5a843652cf4b33e1be25248130349f9f0d34f8",
+    "regenerated_sha256": "ad5e690bac49851945f694c80d5a843652cf4b33e1be25248130349f9f0d34f8"
+  },
+  {
+    "file": "results/phase2_source_bootstrap.csv",
+    "byte_identical": true,
+    "original_sha256": "2a8428e3b2f66bbb9d02638dd801d9d1d53e45b08ea7b0662b820eafaa263d93",
+    "regenerated_sha256": "2a8428e3b2f66bbb9d02638dd801d9d1d53e45b08ea7b0662b820eafaa263d93"
+  },
+  {
+    "file": "results/review_entropy_decomposition_monthly.csv",
+    "byte_identical": true,
+    "original_sha256": "8f76a25bd20c18362ecdfa2fa2f06687462548383498b4d2d58dc2a33f969cfa",
+    "regenerated_sha256": "8f76a25bd20c18362ecdfa2fa2f06687462548383498b4d2d58dc2a33f969cfa"
+  },
+  {
+    "file": "results/review_entropy_decomposition_did.csv",
+    "byte_identical": true,
+    "original_sha256": "c1b88c6de043d77666ce1439eee9a42e622315b70ec3f0cdb28e3712228a2149",
+    "regenerated_sha256": "c1b88c6de043d77666ce1439eee9a42e622315b70ec3f0cdb28e3712228a2149"
+  },
+  {
+    "file": "audit/source_bootstrap_replicated.csv",
+    "byte_identical": true,
+    "original_sha256": "2a8428e3b2f66bbb9d02638dd801d9d1d53e45b08ea7b0662b820eafaa263d93",
+    "regenerated_sha256": "2a8428e3b2f66bbb9d02638dd801d9d1d53e45b08ea7b0662b820eafaa263d93"
+  },
+  {
+    "file": "audit/audit_summary.json",
+    "byte_identical": true,
+    "original_sha256": "24618380e17cbe62ae76fc3f0949e49ba32eea43f70234dbf22b1a7a4a586aef",
+    "regenerated_sha256": "24618380e17cbe62ae76fc3f0949e49ba32eea43f70234dbf22b1a7a4a586aef"
+  },
+  {
+    "file": "audit/decomposition_audit.json",
+    "byte_identical": true,
+    "original_sha256": "d211bdb27558bdb5271c96bf5f0bc71155a84933456e8863070a06b6f1af3d87",
+    "regenerated_sha256": "d211bdb27558bdb5271c96bf5f0bc71155a84933456e8863070a06b6f1af3d87"
+  }
+]
